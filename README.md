@@ -1,16 +1,13 @@
-## Hi there 👋
+<img src="./assets/header.png" alt="Welcome, World! Tech stack: Go, Python, JavaScript, MySQL, Linux, Git, VS Code" width="100%">
 
-<!--
-**aghytoding23-ux/aghytoding23-ux** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hola, I am **aghyxyz** 👋
 
-Here are some ideas to get you started:
+- Student at Telkom University, Surabaya.
+- Working with Go, Python, JavaScript and MySQL.
+- Currently studying Kali Linux.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Projects
+
+- [MultiRBX](https://github.com/aghytoding23-ux/MultiRBX): lightweight Roblox multi-account manager for Windows.
+- [binary-search-iteratif-rekursif](https://github.com/aghytoding23-ux/binary-search-iteratif-rekursif): comparing iterative and recursive binary search.
+- [tubes-sbd-kafe](https://github.com/aghytoding23-ux/tubes-sbd-kafe): café app on MySQL with 1 million transactions.
