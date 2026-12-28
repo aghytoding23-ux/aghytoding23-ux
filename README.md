@@ -1,9 +1,10 @@
-<img src="./assets/header.png" alt="Welcome, World! Tech stack: Go, Python, JavaScript, MySQL, Linux, Git, VS Code" width="100%">
+<img src="./assets/header.png" alt="Welcome, World! Tech stack: Lua, Luau, Go, Python, JavaScript, MySQL, Linux, Git, VS Code" width="100%">
 
 Hola, I am **aghyxyz** 👋
 
 - Student at Telkom University, Surabaya.
-- Working with Go, Python, JavaScript and MySQL.
+- Mainly coding in Lua and Luau.
+- Also working with Go, Python, JavaScript and MySQL.
 - Currently studying Kali Linux.
 
 ### Projects
