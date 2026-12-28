@@ -9,6 +9,6 @@ Hola, I am **aghyxyz** 👋
 
 ### Projects
 
-- [MultiRBX](https://github.com/aghytoding23-ux/MultiRBX): lightweight Roblox multi-account manager for Windows.
+- [MultiRBX](https://github.com/aghytoding23-ux/MultiRBX): lightweight Roblox multi-account manager for Windows and macOs.
 - [binary-search-iteratif-rekursif](https://github.com/aghytoding23-ux/binary-search-iteratif-rekursif): comparing iterative and recursive binary search.
-- [tubes-sbd-kafe](https://github.com/aghytoding23-ux/tubes-sbd-kafe): café app on MySQL with 1 million transactions.
+- [tubes-sbd-kafe](https://github.com/aghytoding23-ux/tubes-sbd-kafe): cafe app on MySQL with 1 million transactions.
